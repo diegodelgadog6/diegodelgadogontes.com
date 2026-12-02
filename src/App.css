@@ -42,6 +42,44 @@ body { background: var(--bg); color: var(--text); }
   box-shadow: 0 0 20px var(--accent), 0 0 40px var(--glow-cyan);
 }
 
+/* ─── LANGUAGE SWITCHER ─── */
+.lang-switch {
+  position: fixed;
+  top: 14px;
+  right: 16px;
+  z-index: 90;
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--line-strong);
+  background: rgba(8, 12, 22, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.lang-btn {
+  min-width: 36px;
+  height: 28px;
+  padding: 0 10px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: color 0.25s ease, background 0.25s ease;
+}
+.lang-btn:hover { color: var(--text); }
+.lang-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.lang-btn.is-active {
+  color: #0a0a0a;
+  background: var(--primary);
+}
+
 /* ─── PARTICLES ─── */
 .particles-container {
   position: fixed;
