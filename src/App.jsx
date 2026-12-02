@@ -202,11 +202,21 @@ const langColors = {
   JavaScript: '#f1e05a',
   Python: '#3572A5',
   'C#': '#178600',
+  Dart: '#00B4AB',
 }
 
 // Same projects and order as the pins on github.com/diegodelgadog6.
 // `repos` lists every GitHub repo of the project (UI and backend when they live apart).
 const pinnedRepos = [
+  {
+    title: 'Jalisco Cómo Vamos',
+    lang: 'Dart',
+    stars: 1,
+    description: 'App móvil en Flutter para explorar la Encuesta de Bienestar de Jóvenes del AMG 2026: comparativas por dimensión, encuesta para la comunidad Tec, consultas con IA y voz, y donativos con Stripe. Backend en Supabase.',
+    repos: [
+      { label: 'GitHub', name: 'CamilaDiazG/Jalisco_Como_Vamos', url: 'https://github.com/CamilaDiazG/Jalisco_Como_Vamos' },
+    ],
+  },
   {
     title: 'Simulación Multiagente INE',
     lang: 'Python',
@@ -251,16 +261,6 @@ const pinnedRepos = [
       { label: 'Backend', name: 'Server-chatify', url: 'https://github.com/diegodelgadog6/Server-chatify' },
     ],
     demoUrl: 'https://chatify.diegodelgadogontes.com',
-  },
-  {
-    title: 'Postify',
-    lang: 'Python',
-    description: 'Red social de publicaciones: interfaz en React y backend en Python con la API y lógica de servidor.',
-    repos: [
-      { label: 'UI', name: 'ui-postify', url: 'https://github.com/diegodelgadog6/ui-postify' },
-      { label: 'Backend', name: 'Server-Postify', url: 'https://github.com/diegodelgadog6/Server-Postify' },
-    ],
-    demoUrl: 'https://postify.diegodelgadogontes.com/profile/e4f72569-8304-4167-882c-c06d6b34da91',
   },
 ]
 
